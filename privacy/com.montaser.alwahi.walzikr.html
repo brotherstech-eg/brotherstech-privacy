@@ -57,13 +57,18 @@ a{color:var(--teal)}
     <div class="card">
       <h2>الأذونات وسبب طلبها</h2>
       <table>
-        <tr><td>الموقع (تقريبي ودقيق)</td><td>لحساب مواقيت الصلاة واتجاه القبلة داخل جهازك فقط. لا يُرسل الموقع إلى أي خادم، ولا يُشارَك مع أي جهة.</td></tr>
-        <tr><td>الإشعارات</td><td>لتنبيهك بمواقيت الصلاة والأذان، ولعرض تقدّم تنزيل التلاوات.</td></tr>
-        <tr><td>المنبّه الدقيق</td><td>حتى يصل الأذان والتذكير في وقتهما بدقة بعد إعادة تشغيل الجهاز.</td></tr>
-        <tr><td>الإنترنت وحالة الشبكة</td><td>لتنزيل التلاوات وبثّها. لا تُرسل أي بيانات عنك في هذه الطلبات.</td></tr>
-        <tr><td>الخدمة في المقدمة — مزامنة البيانات</td><td>لاستكمال تنزيل التلاوات والتطبيق في الخلفية مع إشعار تقدّم ظاهر.</td></tr>
-        <tr><td>الخدمة في المقدمة — تشغيل الوسائط</td><td>لتشغيل التلاوة في الخلفية مع إشعار تحكّم.</td></tr>
-        <tr><td>الاهتزاز</td><td>تنبيه خفيف عند إتمام الذكر أو التنزيل، ويمكن إيقافه من الإعدادات.</td></tr>
+        <tr><td>الموقع الدقيق <span class="code">ACCESS_FINE_LOCATION</span></td><td>مواقيت الصلاة واتجاه القبلة.</td></tr>
+        <tr><td>الموقع التقريبي <span class="code">ACCESS_COARSE_LOCATION</span></td><td>نفس الغرض إذا لم يكن الموقع الدقيق متاحًا.</td></tr>
+        <tr><td>الإنترنت <span class="code">INTERNET</span></td><td>تنزيل التلاوات والتحقق من التحديث.</td></tr>
+        <tr><td>حالة الشبكة <span class="code">ACCESS_NETWORK_STATE</span></td><td>معرفة وجود اتصال قبل التنزيل.</td></tr>
+        <tr><td>الخدمة في المقدمة <span class="code">FOREGROUND_SERVICE</span></td><td>تشغيل التلاوة في الخلفية.</td></tr>
+        <tr><td>الخدمة في المقدمة — تشغيل الوسائط <span class="code">FOREGROUND_SERVICE_MEDIA_PLAYBACK</span></td><td>تشغيل الصوت في الخلفية.</td></tr>
+        <tr><td>الخدمة في المقدمة — مزامنة البيانات <span class="code">FOREGROUND_SERVICE_DATA_SYNC</span></td><td>استكمال التنزيل في الخلفية.</td></tr>
+        <tr><td>الإشعارات <span class="code">POST_NOTIFICATIONS</span></td><td>إشعارات الأذان والتذكيرات.</td></tr>
+        <tr><td>الاهتزاز <span class="code">VIBRATE</span></td><td>اهتزاز مع الأذان.</td></tr>
+        <tr><td>المنبّه الدقيق <span class="code">SCHEDULE_EXACT_ALARM</span></td><td>ضبط مواعيد الأذان بدقة.</td></tr>
+        <tr><td>إبقاء الجهاز مستيقظًا <span class="code">WAKE_LOCK</span></td><td>إكمال الأذان والتلاوة والشاشة مقفولة.</td></tr>
+        <tr><td>إعادة التشغيل <span class="code">RECEIVE_BOOT_COMPLETED</span></td><td>إعادة جدولة الأذان بعد إعادة التشغيل.</td></tr>
       </table>
     </div>
 
